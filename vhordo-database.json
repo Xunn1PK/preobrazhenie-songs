@@ -607,6 +607,70 @@
         "tempo": "100",
         "timeSignature": "6/8"
       }
+    },
+    {
+      "id": "song-mx56as6o-2hg3n",
+      "name": "Велик достойный восхваления",
+      "content": "{c: Куплет 1}\nВе[E]лик, до[A2/E]стойный восхваления Гос[E]подь\nСвя[A2/E]щенно место Бога мое[C#m7]го\nО[E/B]но для всей зем[F#m7]ли[A G#m7 A E]\n\n{c: Куплет 2}\nГос[E]подь, по[A2/E]беду мы нашли свою в Те[E]бе\nТы [A2/E]помогаешь нам повергнуть [C#m7]грех\nСкло[E/B]нимся пред То[F#m7]бой[A E A E]\n\n{c: Припев}\nГос[E]подь, возносим имя мы Твое[G#m7]\nБла[A]годарим за все, [E]что\nТы [F#m7]сделал в нашей [A]жизни\nМы [E]верим в Твою вечную лю[G#m7]бовь\nДля [A]нас один всег[E]да Ты Бог\nНа [F#m7]небесах Ты [A]и на всей зем[E]ле[A E]",
+      "url": "",
+      "playbackUrl": "",
+      "spotify": "",
+      "createdAt": 1796158338864,
+      "drawings": [],
+      "images": [],
+      "accessDays": 0,
+      "metadata": {
+        "artist": "Steve McEwan (Стив Макьюен)",
+        "key": "E",
+        "tempo": "73",
+        "timeSignature": "4/4",
+        "year": "1987",
+        "composer": "Steve McEwan",
+        "copyright": "Dawn Treader Music"
+      }
+    },
+    {
+      "id": "song-mx64e4ux-iptmf",
+      "name": "Слава",
+      "content": "{c: Интро}\n[E2 B/E]\n\n{c: Куплет 1}\n[E2]Великий [B/E]Бог Всемо[Asus2]гущий\n[E2]Великий [B/E]Бог в небе[Asus2]сах\n[E2]Ты славою [B/E]храм Свой на[Asus2]полнил\nМы воз[B]носим [C#m7]лишь Те[Asus]бя\n\n{c: Пред-припев}\n[Asus]Сла[E/G#m7]ва! Воскли[C#m7]цаем [B]мы\n[Asus]Сла[E/G#m7]ва! Божий [F#m6]Сын[F#m], прославлен[Asus]ный Сын!\n\n{c: Припев}\nВзгляд подни[E]ми, двери отк[B/E]рой\nПусть в нашу [E/G#]жизнь Царь славы вой[B/C#]дет\nБудет [Asus]вечно [E/G#]Он наш [Bsus]Бог[B]\n\n{c: Куплет 2}\n[E2]Ты Святой Гос[B/E]подь Всемо[Asus2]гущий\n[E2]Ты Святой Гос[B/E]подь в небе[Asus2]сах\n[E2]Пусть Царство Тво[B/E]е и гос[Asus2]подство\nПри[B]знает [C#m7]вся зем[Asus2]ля\n\n{c: Аутро}\n[B E]",
+      "url": "",
+      "playbackUrl": "",
+      "spotify": "",
+      "createdAt": 1796215602201,
+      "drawings": [],
+      "images": [],
+      "accessDays": 0,
+      "metadata": {
+        "artist": "Hillsong Ukraine",
+        "key": "E",
+        "tempo": "112",
+        "timeSignature": "4/4",
+        "album": "Слава в Вышних",
+        "year": "2004",
+        "composer": "Rouben Morgan",
+        "copyright": "Hillsong Ukraine Publishing"
+      }
+    },
+    {
+      "id": "song-mx64tpzm-uymsr",
+      "name": "Иисус мой Спаситель",
+      "content": "{c: Куплет}\n[A]Иисус мой, [E]Спаситель\nНи[F#m]кто не срав[E]нится с То[D]бой\nТы мой [A/C#]Бог, буду [D]славить Те[A/E]бя\nЗа [F#m]все, что сделал [G]Ты [D/F#]для ме[Esus]ня[E D/E]\n[A]Утешитель, [E]покров мой\nПо[F#m]кой мой и [E]сила в Те[D]бе\nПусть сердце мо[A/C#]е и [D]все во [A/E]мне\n[F#m]Поклоняет[G]ся [D/F#]Те[Esus]бе[E]\n\n{c: Припев}\nВос[A]кликни, зем[F#m]ля, пойте [D]Госпо[D/E]ду![E]\n[A]Слава, ве[F#m]личие, [D]сила Ца[Esus]рю![E]\nПо[F#m]клонятся горы, мо[D]ря воспоют\nПеред [E]именем [F#m]Госпо[E/G#]да\n[A]Все во [F#m]мне прослав[D]ляет Те[D/E]бя[E]\n[A]Только в Те[F#m]бе моя [D]радость всег[Esus]да[E]\nНи в [F#m]чем не нуж[D]даюсь, ког[D/E]да у ме[E]ня есть [A]Ты\n\n{c: Аутро}\n[A F#m D E]",
+      "url": "",
+      "playbackUrl": "",
+      "spotify": "",
+      "createdAt": 1796216329426,
+      "drawings": [],
+      "images": [],
+      "accessDays": 0,
+      "metadata": {
+        "artist": "Hillsong Worship",
+        "composer": "Darlene Zschech",
+        "year": "1993",
+        "copyright": "D. Zschech",
+        "tempo": "75",
+        "timeSignature": "4/4",
+        "key": "A"
+      }
     }
   ]
 }
