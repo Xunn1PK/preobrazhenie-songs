@@ -51,7 +51,7 @@
         }
       ],
       "createdAt": 1796326810535,
-      "lastUsedAt": 1796326899814
+      "lastUsedAt": 1796327829746
     },
     {
       "id": "list-mx7yoaue-262sb",
@@ -96,7 +96,7 @@
       "images": [],
       "accessDays": 0,
       "metadata": {
-        "artist": "Andre Crouch (Андре Кроуч)",
+        "artist": "Andre Crouch",
         "key": "D",
         "tempo": "130",
         "timeSignature": "4/4",
@@ -165,7 +165,7 @@
       "accessDays": 0,
       "metadata": {
         "playback": "https://www.youtube.com/watch?v=8YJ60KblvBE",
-        "artist": "Matt Redman (Мэтт Рэдман)",
+        "artist": "Matt Redman",
         "key": "A",
         "tempo": "115",
         "timeSignature": "4/4",
@@ -187,7 +187,7 @@
       "images": [],
       "accessDays": 0,
       "metadata": {
-        "artist": "Linda Duvall (Линда Дувалл)",
+        "artist": "Linda Duvall",
         "key": "C",
         "tempo": "80",
         "timeSignature": "4/4",
@@ -252,7 +252,7 @@
       "accessDays": 0,
       "metadata": {
         "playback": "https://www.youtube.com/watch?v=R9Kex7jZlsA",
-        "artist": "Lynn DeShazo (Линн ДеШазо)",
+        "artist": "Lynn DeShazo",
         "key": "Bb",
         "tempo": "82",
         "timeSignature": "4/4",
@@ -357,7 +357,7 @@
       "images": [],
       "accessDays": 0,
       "metadata": {
-        "artist": "Chris Tomlin (Крис Томлин)",
+        "artist": "Chris Tomlin",
         "key": "G"
       }
     },
@@ -405,7 +405,7 @@
       "images": [],
       "accessDays": 0,
       "metadata": {
-        "artist": "Chris Tomlin (Крис Томлин)",
+        "artist": "Chris Tomlin",
         "key": "G"
       }
     },
@@ -493,7 +493,7 @@
       "images": [],
       "accessDays": 0,
       "metadata": {
-        "artist": "Elevation Wroship | Слово Жизни Music",
+        "artist": "Elevation Worship | Слово Жизни Music",
         "key": "D"
       }
     },
@@ -543,7 +543,7 @@
       "accessDays": 0,
       "metadata": {
         "year": "1995",
-        "artist": "Marie Barnett (Марье Барнетт)",
+        "artist": "Marie Barnett",
         "album": "Breathe",
         "copyright": "Mercy / Vineyard",
         "key": "A"
@@ -637,7 +637,7 @@
       "accessDays": 0,
       "metadata": {
         "key": "C",
-        "artist": "Hillson Ukraine",
+        "artist": "Hillsong Ukraine",
         "tempo": "126",
         "timeSignature": "4/4",
         "album": "Свежий Ветер",
@@ -695,7 +695,7 @@
       "images": [],
       "accessDays": 0,
       "metadata": {
-        "artist": "Steve McEwan (Стив Макьюен)",
+        "artist": "Steve McEwan",
         "key": "E",
         "tempo": "73",
         "timeSignature": "4/4",
@@ -828,8 +828,13 @@
       "images": [],
       "accessDays": 0,
       "metadata": {
-        "artist": "Я инструмент хвалы и прославления",
-        "key": "A"
+        "artist": "Gateway Worship | Слово Жизни Music",
+        "key": "A",
+        "tempo": "73",
+        "timeSignature": "4/4",
+        "composer": "Abbie Gamboa, Josiah Funderburk, Zac Rowe",
+        "year": "2023",
+        "copyright": "Abbie Gamboa Publishing / Gateway Music Global Publishing / UR Creative (BMI)"
       }
     },
     {
