@@ -3,12 +3,86 @@
     {
       "id": "folder-mvzngasg-hx3sx",
       "name": "2026",
-      "lists": [],
+      "lists": [
+        "list-mx7ylprb-woo95"
+      ],
       "createdAt": 1793647570336,
+      "type": "default"
+    },
+    {
+      "id": "folder-mx7ynv9a-xgvke",
+      "name": "2027",
+      "lists": [
+        "list-mx7yoaue-262sb"
+      ],
+      "createdAt": 1796326910974,
       "type": "default"
     }
   ],
-  "lists": [],
+  "lists": [
+    {
+      "id": "list-mx7ylprb-woo95",
+      "name": "6 ноября",
+      "songs": [
+        {
+          "id": "song-mx56as6o-2hg3n",
+          "lastKnownName": "Велик достойный восхваления",
+          "transposed": "D"
+        },
+        {
+          "id": "song-mx7mxbd2-zgedc",
+          "lastKnownName": "Ты искупил мир от греха",
+          "transposed": "C"
+        },
+        {
+          "id": "song-mx64tpzm-uymsr",
+          "lastKnownName": "Иисус мой Спаситель",
+          "transposed": "G"
+        },
+        {
+          "id": "song-mx7md0e4-tu9nu",
+          "lastKnownName": "Славлю Тебя Господи",
+          "transposed": "C"
+        },
+        {
+          "id": "song-mx64e4ux-iptmf",
+          "lastKnownName": "Слава",
+          "transposed": "C"
+        }
+      ],
+      "createdAt": 1796326810535,
+      "lastUsedAt": 1796326899814
+    },
+    {
+      "id": "list-mx7yoaue-262sb",
+      "name": "7 января | Рождество",
+      "songs": [
+        {
+          "id": "song-mwzfa7th-3pq4a",
+          "lastKnownName": "Тихая ночь"
+        },
+        {
+          "id": "song-mx7w41d3-8y4a5",
+          "lastKnownName": "Царь мой"
+        },
+        {
+          "id": "song-mvzj2nrn-hio40",
+          "lastKnownName": "Наш Бог так велик"
+        },
+        {
+          "id": "song-mx7wzgxr-citrf",
+          "lastKnownName": "Лишь Ты",
+          "transposed": "G"
+        },
+        {
+          "id": "song-mx7xpmml-lbrbd",
+          "lastKnownName": "Радуйся мир"
+        }
+      ],
+      "createdAt": 1796326931174,
+      "lastUsedAt": 1796327727148
+    }
+  ],
   "songs": [
     {
       "id": "song-mvsnc0ip-d3g83",
@@ -616,6 +690,7 @@
       "playbackUrl": "",
       "spotify": "",
       "createdAt": 1796158338864,
+      "lastTransposed": "D",
       "drawings": [],
       "images": [],
       "accessDays": 0,
@@ -637,6 +712,7 @@
       "playbackUrl": "",
       "spotify": "",
       "createdAt": 1796215602201,
+      "lastTransposed": "C",
       "drawings": [],
       "images": [],
       "accessDays": 0,
@@ -659,6 +735,7 @@
       "playbackUrl": "",
       "spotify": "",
       "createdAt": 1796216329426,
+      "lastTransposed": "G",
       "drawings": [],
       "images": [],
       "accessDays": 0,
@@ -680,6 +757,7 @@
       "playbackUrl": "",
       "spotify": "",
       "createdAt": 1796306249020,
+      "lastTransposed": "C",
       "drawings": [],
       "images": [],
       "accessDays": 0,
@@ -702,6 +780,7 @@
       "playbackUrl": "",
       "spotify": "",
       "createdAt": 1796307196358,
+      "lastTransposed": "C",
       "drawings": [],
       "images": [],
       "accessDays": 0,
@@ -744,6 +823,7 @@
       "playbackUrl": "",
       "spotify": "",
       "createdAt": 1796324093056,
+      "lastTransposed": "G",
       "drawings": [],
       "images": [],
       "accessDays": 0,
@@ -755,7 +835,7 @@
     {
       "id": "song-mx7xpmml-lbrbd",
       "name": "Радуйся мир",
-      "content": "{c: Куплет 1}\n[G]Радуйся, мир! Гос[C]подь [D]гря[G]дёт\nЗем[C]ля, ли[D]куй пред [Em]Ним!\nПри[G]ми скорей Царя царей\nИ [G]пойте новый гимн, и [D]пойте новый гимн\nИ [G/H]пойте, [C]пойте [D]новый [G]гимн\n\n{c: Проигрыш}\n[G C D]\n[G C D Em]\n\n{c: Куплет 2}\n[G]Радуйся, мир! [C]Христос [D]при[G]шёл\nВ церк[C]вях [D]поют [Bm]о Нём\nПо[G]ля, сады, леса, холмы\nИм[G]вторят с торжеством, им [D]вторят с торжеством\nИм [G/H]вторят, [C]вторят с [D]торжест[G]вом\n\n{c: Проигрыш}\n[G C D]\n[G C D Em]\n\n{c: Куплет 3}\n[G]Принёс Он [C]мир и [D]благо[G]дать\nЧтоб [C]все мог[D]ли [Em]познать\nКак [G]Бог велик и справедлив\nКак [G]нас Он возлюбил, как [D]нас Он возлюбил\nКак [G/H]нас, как [C]нас Он [D]возлю[G]бил\n\n{c: Проигрыш}\n[G Gsus G Gsus]\n\n{c: Проигрыш (после второго 3 куплета)}\n[G Am G/H C]\n\n{c: Бридж x2}\nРадуйся [G]мир, Радуйся [Am]мир\nРадуйся [G/H]мир, Гос[C]подь нас возлюбил",
+      "content": "{c: Куплет 1}\n[G]Радуйся, мир! Гос[C]подь [D]гря[G]дёт\nЗем[C]ля, ли[D]куй пред [Em]Ним!\nПри[G]ми скорей Царя царей\nИ [G]пойте новый гимн, и [D]пойте новый гимн\nИ [G/H]пойте, [C]пойте [D]новый [G]гимн\n\n{c: Куплет 2}\n[G]Радуйся, мир! [C]Христос [D]при[G]шёл\nВ церк[C]вях [D]поют [Bm]о Нём\nПо[G]ля, сады, леса, холмы\nИм[G]вторят с торжеством, им [D]вторят с торжеством\nИм [G/H]вторят, [C]вторят с [D]торжест[G]вом\n\n{c: Куплет 3}\nЧтоб [G]грех не ослеп[C]лял [D]на[G]род\nЧтоб [C]терны [D]не [Bm]росли\nОн [G]жизнь даёт, снимает гнёт\nВо [G]всех концах земли, во [D]всех концах земли\nВо [G/H]всех, во [C]всех кон[D]цах зем[G]ли\n\n{c: Куплет 4}\n[G]Принёс Он [C]мир и [D]благо[G]дать\nЧтоб [C]все мог[D]ли [Em]познать\nКак [G]Бог велик и справедлив\nКак [G]нас Он возлюбил, как [D]нас Он возлюбил\nКак [G/H]нас, как [C]нас Он [D]возлю[G]бил",
       "url": "",
       "playbackUrl": "",
       "spotify": "",
@@ -764,7 +844,13 @@
       "images": [],
       "accessDays": 0,
       "metadata": {
-        "key": "G"
+        "key": "G",
+        "artist": "",
+        "tempo": "80",
+        "timeSignature": "4/4",
+        "copyright": "Public Domain",
+        "year": "1719",
+        "composer": "Isaac Watts, Lowell Manson"
       }
     },
     {
